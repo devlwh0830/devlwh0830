@@ -4,8 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Hello%2C+I%27m+Wonhee+Lee;App+%26+Web+Developer;TEAM+INNOVIX+%C2%B7+invix.lab" alt="Typing SVG" />
 
-앱과 웹을 만들며 일상의 불편을 코드로 푸는 개발자입니다.<br>
-**TEAM INNOVIX**에서 서비스를 만들고, IT 매거진 **invix.lab**를 운영하고 있어요.
+AI를 이용한 제품을 만들며 일상의 불편을 코드로 푸는 개발자입니다.<br>
+**TEAM INNOVIX**에서 서비스를 만들고 있어요.
 
 [![Website](https://img.shields.io/badge/devlwh.com-020617?style=for-the-badge&logo=googlechrome&logoColor=A3E635)](https://devlwh.com/)
 [![Email](https://img.shields.io/badge/story3798@naver.com-020617?style=for-the-badge&logo=naver&logoColor=22D3EE)](mailto:story3798@naver.com)
@@ -40,8 +40,6 @@
 ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=22D3EE)
 
 </div>
-
-> 자세한 기술 이력은 [Programmers 프로필](https://career.programmers.co.kr/pr/octopus)에서 확인할 수 있어요.
 
 ---
 
